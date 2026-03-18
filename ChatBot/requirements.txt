@@ -1,5 +1,5 @@
 # Core Requirements
-nltk==3.8.1
+nltk==3.9.3
 python==3.9.0
 requests==2.31.0
 
